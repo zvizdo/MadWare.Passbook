@@ -240,4 +240,6 @@ ModelManifest.xml
 
 # FAKE - F# Make
 .fake/
-src/pass.com.YOUR_CERT_PASSWORD.p12
+
+# CERTS
+*.p12
